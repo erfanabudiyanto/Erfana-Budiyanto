@@ -1,0 +1,5 @@
+{
+  "name": "Jurnal Harian Kelas 6B",
+  "description": "Aplikasi jurnal harian digital untuk SD N Ngablak Kelas 6B. Memantau kehadiran, materi pelajaran, dan mengirim laporan otomatis ke WhatsApp wali murid.",
+  "requestFramePermissions": []
+}
